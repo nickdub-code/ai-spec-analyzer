@@ -146,9 +146,10 @@ ai-spec-analyzer/
 
 Если у вас есть вопросы или предложения, не стесняйтесь связаться:
 
-- **Email:** your.email@example.com
-- **LinkedIn:** [Your LinkedIn Profile](https://linkedin.com/in/yourprofile)
-- **GitHub:** [@yourusername](https://github.com/yourusername)
+- **Email:** nick.businessproposals@gmail.com
+- **LinkedIn:** (https://www.linkedin.com/in/nikita-dubinin-6b69a5186/)
+- **GitHub:** @nickdub-code
+- **Telegram:** @ti_zloy
 
 ---
 
