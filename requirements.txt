@@ -1,0 +1,8 @@
+google-generativeai
+notion-client
+python-dotenv
+requests
+# Новые библиотеки для Google Drive:
+google-api-python-client
+google-auth-httplib2
+google-auth-oauthlib
